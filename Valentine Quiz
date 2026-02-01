@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Will You Be My Valentine? 💘</h1>
+        <p>You can’t press No 😏</p>
+
+        <div class="buttons">
+            <button class="yes" onclick="sayYes()">Yes 💕</button>
+            <button id="noBtn">No 🙈</button>
+        </div>
+
+        <h2 id="response"></h2>
+    </div>
+
+    <audio id="moveSound" src="move.mp3" preload="auto"></audio>
+    <audio id="yesSound" src="yes.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
